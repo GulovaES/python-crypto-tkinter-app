@@ -57,7 +57,7 @@ Gриложение для получения и отображения акту
 
 ## Скачать
 
-- [kurs.py](kurs.py)
+- [kurs.py](https://github.com/user-attachments/files/22801964/kurs.py)
 
 ## Исходный код
 ```python
